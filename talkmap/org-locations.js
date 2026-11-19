@@ -50,6 +50,11 @@ var addressPoints = [
     -0.1277653
   ],
   [
+    "<a href=\"/talks/#2026-11-04\" target=\"_top\">Centre for Astrophysics Research, University of Hertfordshire</a><br>Hatfield, United Kingdom",
+    51.7634675,
+    -0.2258741
+  ],
+  [
     "<a href=\"/talks/#2025-09-17\" target=\"_top\">Beyond 2pt Statistics Meet Survey Systematics, Kavli IPMU</a><br>Tokyo, Japan",
     35.6768601,
     139.7638947
@@ -61,8 +66,8 @@ var addressPoints = [
   ],
   [
     "<a href=\"/talks/#2024-10-17\" target=\"_top\">Institut d'Astrophysique de Paris, Sorbonne Universit\u00e9</a><br>Paris, France",
-    48.8534951,
-    2.3483915
+    48.8588897,
+    2.320041
   ],
   [
     "<a href=\"/talks/#2025-10-03\" target=\"_top\">Oskar Klein Centre, Stockholm University</a><br>Stockholm, Sweden",
@@ -76,8 +81,8 @@ var addressPoints = [
   ],
   [
     "<a href=\"/talks/#2024-07-10\" target=\"_top\">CosmoVerse, Jagiellonian University in Krakow</a><br>Krakow, Poland",
-    50.0469432,
-    19.9971534
+    50.0619474,
+    19.9368564
   ],
   [
     "<a href=\"/talks/#2025-05-14\" target=\"_top\">Open University</a><br>Milton Keynes, United Kingdom",
@@ -121,8 +126,8 @@ var addressPoints = [
   ],
   [
     "<a href=\"/talks/#2024-10-16\" target=\"_top\">Institut d'Astrophysique de Paris, Sorbonne Universit\u00e9</a><br>Paris, France",
-    48.8534951,
-    2.3483915
+    48.8588897,
+    2.320041
   ],
   [
     "<a href=\"/talks/#2025-10-01\" target=\"_top\">Oskar Klein Centre, Stockholm University</a><br>Stockholm, Sweden",
@@ -191,8 +196,8 @@ var addressPoints = [
   ],
   [
     "<a href=\"/talks/#2022-04-22\" target=\"_top\">LFI in Paris, \u00c9cole Normale Sup\u00e9rieure</a><br>Paris, France",
-    48.8534951,
-    2.3483915
+    48.8588897,
+    2.320041
   ],
   [
     "<a href=\"/talks/#2025-03-26\" target=\"_top\">Euclid Consortium Meeting</a><br>Leiden, Netherlands",
@@ -251,8 +256,8 @@ var addressPoints = [
   ],
   [
     "<a href=\"/talks/#2026-03-25\" target=\"_top\">Euclid Detector Conference, European Space Research and Technology Centre (ESTEC)</a><br>Noordwijk, Netherlands",
-    52.2410856,
-    4.4461969
+    52.2695414,
+    4.4796931
   ],
   [
     "<a href=\"/talks/#2025-11-04\" target=\"_top\">KiDS Meeting, Newcastle University</a><br>Newcastle, United Kingdom",
