@@ -94,11 +94,79 @@
 
 .c-area {
   position: relative;
+  isolation: isolate;
   padding: 1.5rem 1.5rem 1.6rem;
   background: #fff;
-  transition: background 0.2s ease, transform 0.2s ease;
 }
-.c-area:hover { background: var(--paper); }
+
+.c-area__image,
+.c-area__toggle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.c-area__image {
+  z-index: -1;
+  object-fit: cover;
+  opacity: 0;
+  filter: saturate(0.78);
+  transition: none;
+}
+.c-area__image--photo { filter: saturate(0.8) brightness(1.5); }
+.c-area__image--arcs {
+  object-position: 83% 50%;
+  filter: brightness(2);
+}
+/* Turn the plot's white paper dark while keeping the contour hues. */
+.c-area__image--plot { filter: invert(1) hue-rotate(180deg) brightness(2); }
+
+.c-area__toggle {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.c-cosmos .c-area__toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+.c-area__toggle i {
+  display: none;
+  position: absolute;
+  top: 1.7rem;
+  right: 1.5rem;
+  font-size: 0.9rem;
+}
+@media (any-pointer: coarse) {
+  .c-area__toggle i { display: block; }
+}
+
+/* Switch text and paper together, then fade the image in underneath. */
+.c-area__note, .c-area__desc { transition: none; }
+.c-area.is-revealed {
+  background: var(--void);
+
+  /* Keep the small gold symbols legible even over bright stars. */
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: 4rem;
+    background: linear-gradient(rgba(11,17,32,0.45) 55%, transparent);
+  }
+  .c-area__image {
+    opacity: 0.38;
+    transition: opacity 0.3s ease-out;
+  }
+  .c-area__note, .c-area__toggle { color: var(--gold); }
+  .c-area__title, .c-area__desc {
+    color: #fff;
+    text-shadow: 0 1px 4px var(--void);
+  }
+}
 
 .c-area__note {
   display: inline-block;
