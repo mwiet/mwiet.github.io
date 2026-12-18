@@ -9,13 +9,13 @@
 .c-cosmos {
   /* Ink + accents tuned for legibility on the site's light background,
      kept in the same family as the hero (_hero.scss). */
-  --ink:        #10131c;   // near-void, for headings
-  --ink-2:      #333c4d;   // body copy
-  --muted:      #667089;   // captions / meta
-  --gold:       #e9b45a;   // hero gold (for dark cards)
-  --gold-ink:   #9c6f16;   // gold that reads on white (eyebrows, rules)
+  --ink:        #{$heading-color};   // near-void, for headings
+  --ink-2:      #{$text-color};   // body copy
+  --muted:      #{$muted-color};   // captions / meta
+  --gold:       #{$gold};   // hero gold (for dark cards)
+  --gold-ink:   #916610;   // gold that reads on white (eyebrows, rules)
   --lens:       #7ea6dd;   // hero lens blue (dark cards)
-  --lens-ink:   #33628f;   // lens blue that reads on white (links)
+  --lens-ink:   #{$link-color};   // lens blue that reads on white (links)
   --void:       #0b1120;   // dark card background
   --void-2:     #111a2e;
   --line:       rgba(16, 19, 28, 0.12);
@@ -23,7 +23,6 @@
   --paper:      #f7f5f0;   // warm panel tint
 
   color: var(--ink-2);
-  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* ---- Neutralise theme .page__content rules that would leak in ---------- */
   p { margin: 0 0 1rem; text-indent: 0; font-size: 1rem; line-height: 1.7; }
@@ -35,13 +34,12 @@
   :focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
 }
 
-/* Shared eyebrow — a small monospace kicker with a lead rule. */
+/* Shared eyebrow — a small uppercase label with a lead rule. */
 .c-eyebrow {
   display: flex;
   align-items: center;
   gap: 0.7em;
   margin: 0 0 1.1rem;
-  font-family: "Space Mono", monospace;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -59,7 +57,6 @@
 /* Shared heading + intro. */
 .c-h2 {
   margin: 0 0 0.9rem;
-  font-family: "Spectral", Georgia, serif;
   font-weight: 300;
   font-size: clamp(1.7rem, 3.6vw, 2.5rem);
   line-height: 1.12;
@@ -106,7 +103,6 @@
 .c-area__note {
   display: inline-block;
   margin: 0 0 0.9rem;
-  font-family: "Space Mono", monospace;
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -116,7 +112,6 @@
 
 .c-area__title {
   margin: 0 0 0.5rem;
-  font-family: "Spectral", Georgia, serif;
   font-weight: 500;
   font-size: 1.16rem;
   line-height: 1.2;
@@ -138,7 +133,6 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5em;
-  font-family: "Space Mono", monospace;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -203,7 +197,6 @@
 }
 .c-about__title {
   margin: 0 0 1.1rem;
-  font-family: "Spectral", Georgia, serif;
   font-weight: 300;
   font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.05;
@@ -284,7 +277,6 @@
   position: absolute;
   left: 0; right: 0; bottom: 0;
   padding: 1.4rem 1rem 0.8rem;
-  font-family: "Space Mono", monospace;
   font-size: 0.74rem;
   letter-spacing: 0.04em;
   color: #eef1f6;
@@ -373,7 +365,6 @@
   top: 0.9rem; left: 0.9rem;
   z-index: 1;
   padding: 0.32em 0.72em;
-  font-family: "Space Mono", monospace;
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -391,7 +382,6 @@
 }
 .c-exhibit__kicker {
   margin: 0 0 0.3rem;
-  font-family: "Space Mono", monospace;
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -399,7 +389,6 @@
 }
 .c-exhibit__title {
   margin: 0 0 0.6rem;
-  font-family: "Spectral", Georgia, serif;
   font-weight: 400;
   font-size: 1.3rem;
   line-height: 1.15;
@@ -418,7 +407,6 @@
   gap: 0.5em;
   align-self: flex-start;
   padding: 0.6em 1.1em;
-  font-family: "Space Mono", monospace;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -452,7 +440,6 @@
 }
 .c-figure figcaption {
   margin-top: 0.7rem;
-  font-family: "Space Mono", monospace;
   font-size: 0.72rem;
   line-height: 1.55;
   letter-spacing: 0.01em;
